@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Gear43</title>
+  <style>
+    :root {
+      --bg: #07090d;
+      --surface: #121720;
+      --elevated: #181e29;
+      --border: #2b3444;
+      --accent: #ff6a1a;
+      --blue: #2c82ff;
+      --text: #f4f6fa;
+      --muted: #9aa4b5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 85% 0%, rgba(255,106,26,0.10), transparent 38%), var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(13, 17, 23, 0.92);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 22px;
+      font-weight: 800;
+      font-style: italic;
+    }
+    .brand span { color: var(--accent); }
+    .nav a.link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    main {
+      max-width: 820px;
+      margin: 28px auto 60px;
+      padding: 0 20px;
+    }
+    .panel {
+      background: linear-gradient(180deg, var(--elevated), var(--surface));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      font-style: italic;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: #d7deea;
+      font-size: 15px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: rgba(255, 106, 26, 0.12);
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    .callout {
+      border-left: 3px solid var(--blue);
+      background: rgba(44, 130, 255, 0.08);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: #dce7fa;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">GEAR<span>43</span></a>
+      <a class="link" href="delete-account.html">Delete Account &rarr;</a>
+    </div>
+  </header>
+
+  <main>
+    <article class="panel">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 31, 2026 &bull; App: Gear43 (<code>com.gear43.app</code>)</p>
+
+      <p>
+        <strong>Gear43</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is a motorcycle riding companion app operated by
+        <strong>Sigma43</strong>. This Privacy Policy explains what information we collect, why we collect it,
+        which services process it, and how you can control or delete your data.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>What is collected</th>
+            <th>Why it is used</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account &amp; Profile</strong></td>
+            <td>Display name, email address, Firebase UID, unique 6-character rider code, public/private auto-accept preference, and Google profile info/photo URL (only if you choose Continue with Google).</td>
+            <td>Authentication, single-device session protection, and connecting with friends (My Gang) on Gear43.</td>
+          </tr>
+          <tr>
+            <td><strong>Location Data</strong><br>(Precise &amp; Background during rides)</td>
+            <td>GPS coordinates, speed, bearing, and altitude recorded while a ride is active (including when your screen is off or the app is in the background via a foreground service).</td>
+            <td>Live ride tracking, speed/distance calculation, turn-by-turn navigation, ride history maps, live group rider markers, left-behind alerts, and SOS coordinates.</td>
+          </tr>
+          <tr>
+            <td><strong>Motion &amp; Device Sensors</strong></td>
+            <td>Accelerometer, gyroscope, and rotation vector readings processed on your phone during active rides.</td>
+            <td>Lean-angle calculation, crash detection countdowns, and pothole/speed-breaker detection. Raw sensor streams are not uploaded.</td>
+          </tr>
+          <tr>
+            <td><strong>Audio / Microphone</strong></td>
+            <td>Live microphone audio during group ride voice intercom sessions (only after you grant permission and join intercom).</td>
+            <td>Real-time voice communication with riders in the same active ride. Audio is streamed through Agora and is <strong>not recorded or stored</strong> by Gear43.</td>
+          </tr>
+          <tr>
+            <td><strong>Garage &amp; Ride Logs</strong></td>
+            <td>Bike details (nickname, make, model, year, registration number, odometer), service/insurance/PUC expiry dates, fuel &amp; expense logs, and completed ride summaries.</td>
+            <td>Synced to your private account in Cloud Firestore so your garage follows you across devices and powers service reminders.</td>
+          </tr>
+          <tr>
+            <td><strong>Ride Tales &amp; Bookmarks</strong></td>
+            <td>Title, story text, optional route/place label, bike name, distance, tags, and likes for tales you choose to publish; private list of bookmarked tales (<em>Saved Tales</em>).</td>
+            <td>Powers the community <em>Explore &rarr; Rider Tales</em> feed, <em>My Tales</em>, and <em>Saved Tales</em>. Only publish details you want other signed-in riders to see.</td>
+          </tr>
+          <tr>
+            <td><strong>Road Hazard Reports</strong></td>
+            <td>Coarse map cell (~11 m), hazard type (pothole/bump), severity, and report count.</td>
+            <td>Shared anonymous hazard map warning riders approaching reported potholes or bumps.</td>
+          </tr>
+          <tr>
+            <td><strong>On-Device Only Data</strong></td>
+            <td>Custom profile photo (uploaded from gallery or taken with camera), emergency contact phone number, theme/accent preferences, and notification reminder deduplication flags.</td>
+            <td>Stored strictly on your phone (app-private files / SharedPreferences / DataStore) and never uploaded to our servers.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. How We Share Information</h2>
+      <ul>
+        <li><strong>With riders in the same group ride:</strong> Your display name, live location, speed, and any SOS/crash alerts you trigger are visible to members of that active ride.</li>
+        <li><strong>With mutual friends (My Gang):</strong> Friends you add (or accept) can see your display name, rider code, and whether you are hosting an active ride. Your email address is never shown to other riders.</li>
+        <li><strong>Public rides &amp; Ride Tales:</strong> If you explicitly set a ride to <em>Public</em> or publish a <em>Ride Tale</em>, that content (along with your display name and like count) is visible to other signed-in Gear43 riders in Home and Explore.</li>
+        <li><strong>Service providers:</strong> We do <strong>not</strong> sell your personal data. We use the following providers to operate app features:
+          <ul>
+            <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Functions) &mdash; accounts, database sync, and token generation.</li>
+            <li><strong>Google Maps Platform</strong> &mdash; map rendering and location display.</li>
+            <li><strong>Agora</strong> &mdash; encrypted real-time relay for group ride voice intercom.</li>
+            <li><strong>Open-Meteo</strong> &mdash; receives GPS coordinates to retrieve sea-level terrain elevation.</li>
+            <li><strong>OSRM</strong> &mdash; receives origin/destination coordinates to compute road routes and turn instructions.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>3. Permissions Explained</h2>
+      <ul>
+        <li><strong>Precise / Background Location &amp; Foreground Service (Location):</strong> Keeps recording your ride, navigation, group position, and safety alerts even when your screen turns off.</li>
+        <li><strong>Microphone &amp; Bluetooth Connect:</strong> Used only when you actively enable group ride voice intercom and route audio to a helmet headset.</li>
+        <li><strong>Notifications:</strong> Displays ongoing ride status, left-behind alerts, SOS countdowns, and bike service/insurance/PUC reminders.</li>
+        <li><strong>Camera / Photo Picker (Optional):</strong> Only invoked when you choose to set or update your local profile photo. Photos remain on your device.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        We keep your account and ride data only while your account is active. You can permanently delete your account, bikes, fuel/expense logs,
+        ride history, published Ride Tales, saved bookmarks, friendships, rider code, and profile directly inside the app anytime under
+        <strong>Profile &rarr; Edit Profile &rarr; Delete account</strong>.
+        See our <a href="delete-account.html">Account &amp; Data Deletion page</a> for full instructions and an email request option if you have uninstalled the app.
+      </p>
+
+      <h2>5. Security</h2>
+      <p>
+        All data in transit uses HTTPS/TLS encryption. Access to your bikes, logs, ride history, private active rides, saved bookmarks, and voice tokens is restricted
+        by Firebase Authentication and Firestore Security Rules. Group ride voice tokens are short-lived and issued only to verified ride members.
+      </p>
+
+      <h2>6. Safety Disclaimer</h2>
+      <div class="callout">
+        Crash detection, left-behind alerts, SOS notifications, and pothole warnings are rider assistance features only. They rely on GPS,
+        device sensors, and mobile network availability and may not trigger in every situation. Always ride responsibly and contact emergency services directly when needed.
+      </div>
+
+      <h2>7. Children&rsquo;s Privacy</h2>
+      <p>
+        Gear43 is intended for licensed riders aged 18 and older (or the minimum legal riding age in your region). We do not knowingly collect personal information from children under 13.
+      </p>
+
+      <h2>8. Your Privacy Rights (Including India DPDP Act, 2023)</h2>
+      <p>
+        Depending on your location &mdash; including under India&rsquo;s Digital Personal Data Protection Act, 2023 &mdash; you have the right to access,
+        correct, withdraw consent for, or erase your personal data. You can edit your profile and bike details inside the app, revoke permissions in Android Settings,
+        or permanently delete your account via <strong>Profile &rarr; Edit Profile &rarr; Delete account</strong>.
+      </p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as Gear43 evolves. Updates will be posted on this page with a revised effective date.
+      </p>
+
+      <h2>10. Contact Us</h2>
+      <p>
+        For privacy questions, grievances, or data requests, contact:<br>
+        <strong>Sigma43</strong><br>
+        Email: <a href="mailto:Sigma43info@gmail.com">Sigma43info@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>
+      &copy; 2026 Sigma43 &bull; Gear43
+    </footer>
+  </main>
+</body>
+</html>
